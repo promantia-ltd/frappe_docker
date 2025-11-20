@@ -1,0 +1,53 @@
+[
+    {
+
+        "url": "https://github.com/frappe/erpnext.git",
+        "app": "erpnext",
+        "branch": "version-15"
+    },
+    {
+        "url": "https://github.com/frappe/helpdesk.git",
+        "app": "helpdesk",
+        "branch": "main"
+    },
+    {
+        "url": "https://github.com/frappe/hrms.git",
+        "app": "hrms",
+        "branch": "version-15" 
+    },
+    {
+        "url": "https://github.com/frappe/telephony.git",
+        "app": "telephony",
+        "branch": "develop" 
+    },
+    {
+        "url" : "https://github.com/resilient-tech/india-compliance",
+        "app": "india_compliance",
+        "branch": "version-15" 
+    },
+    {
+        "url" : "https://github.com/frappe/insights.git",
+        "app": "insights",
+        "branch": "version-3" 
+    },
+    {
+        "url" : "https://github.com/frappe/lms.git",
+        "app": "lms",
+        "branch": "main"
+    },
+    {
+        "url" : "https://github.com/frappe/payments.git",
+        "app": "payments",
+        "branch": "version-15"
+    },
+    {
+        "url" : "https://github.com/promantia-ltd/promantia_erpnext_app",
+        "app": "promantia",
+        "branch": "prod" 
+    },
+    {
+        "url" : "https://github.com/frappe/wiki.git",
+        "app": "wiki",
+        "branch": "master" 
+    }
+]
