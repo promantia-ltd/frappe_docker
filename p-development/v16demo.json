@@ -1,0 +1,28 @@
+[
+    {
+
+        "url": "https://github.com/frappe/erpnext.git",
+        "app": "erpnext",
+        "branch": "version-16-beta"
+    },
+    {
+        "url": "https://github.com/frappe/hrms.git",
+        "app": "hrms",
+        "branch": "version-16-beta" 
+    },
+    {
+        "url" : "https://github.com/resilient-tech/india-compliance",
+        "app": "india_compliance",
+        "branch": "version-16-beta" 
+    },
+    {
+        "url" : "https://github.com/frappe/insights.git",
+        "app": "insights",
+        "branch": "version-3" 
+    },
+    {
+        "url" : "https://github.com/frappe/wiki.git",
+        "app": "wiki",
+        "branch": "master" 
+    }
+]
